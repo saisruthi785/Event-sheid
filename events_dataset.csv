@@ -1,0 +1,11 @@
+Event_Name,Category,Location,Day,Rating,Popularity,Duration,Ticket_Price,Demand,Trust_Label
+Music Fest,Music,Hyderabad,Weekend,8.5,12000,120,1500,High,Trusted
+Tech Workshop,Workshop,Hyderabad,Weekday,7.2,4000,90,800,Medium,Trusted
+Comedy Show,Entertainment,Hyderabad,Weekend,8.0,9000,100,1200,High,Trusted
+Startup Meetup,Business,Hyderabad,Weekday,6.8,2000,120,500,Low,Risky
+Dance Night,Music,Hyderabad,Weekend,8.3,11000,130,1400,High,Trusted
+Art Workshop,Workshop,Hyderabad,Weekday,7.0,3500,80,700,Medium,Trusted
+Food Festival,Festival,Hyderabad,Weekend,8.6,15000,180,1600,High,Risky
+Yoga Session,Health,Hyderabad,Weekday,6.5,1800,60,400,Low,Risky
+Gaming Event,Entertainment,Hyderabad,Weekend,7.9,8000,150,1300,High,Trusted
+Coding Bootcamp,Workshop,Hyderabad,Weekday,7.3,4200,200,900,Medium,Trusted
